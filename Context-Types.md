@@ -1,0 +1,48 @@
+## Context Types
+
+Currently implemented types: 
+
+- article
+- audiobook
+- beach
+- blog_posting
+- book
+- breadcrumb_list
+- contact_point
+- corporation
+- creative_work
+- duration
+- event
+- geo_coordinates
+- image_object
+- invoice
+- list_item
+- local_business
+- media_object
+- music_album
+- music_group
+- music_playlist
+- music_recording
+- news_article
+- offer
+- order
+- organization
+- person
+- place
+- postal_address
+- price_specification
+- product
+- rating
+- recipe
+- review
+- sculpture
+- search_box
+- thing
+- video_object
+- web_page
+- web_site
+- MonetaryAmount
+- JobPosting
+- FAQPage
+- Question
+- Answer
